@@ -29,13 +29,3 @@ Para fins de avaliação, a documentação cobre o desenvolvimento de três pila
 1. **Hardware (IoT):** Código de controle do microcontrolador ESP32 em C++, circuitos e botões de chamada física.
 2. **Nuvem (Cloud):** Estruturação do banco de dados em tempo real no Google Firebase (Realtime Database).
 3. **Interface (Web):** Painel do atendente (Dashboard) desenvolvido em React moderno e responsivo.
-
----
-_Dica: Você também pode navegar rapidamente entre estes arquivos utilizando o menu fixo na barra lateral direita (Sidebar)._Carta de Apresentação:
-[CARTA_DE_APRESENTACAO.docx](https://github.com/user-attachments/files/28903125/CARTA_DE_APRESENTACAO.docx)
-
-Roteiro de Extensão:
-[ROTEIRO_DE_EXTENSAO.docx](https://github.com/user-attachments/files/28903128/ROTEIRO_DE_EXTENSAO.docx)
-
-Apresentação do Projeto - Smart Waiter:
-[Smart Waiter System - IoT & Web Dashboard.pptx](https://github.com/user-attachments/files/28903129/Smart.Waiter.System.-.IoT.Web.Dashboard.pptx)
