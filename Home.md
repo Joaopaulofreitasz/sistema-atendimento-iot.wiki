@@ -2,9 +2,6 @@
 
 Bem-vindo à documentação oficial do projeto **Smart Waiter**! Este sistema foi desenvolvido como um projeto de extensão universitária com o objetivo de otimizar o atendimento em estabelecimentos comerciais utilizando Internet das Coisas (IoT).
 
----
-
-### 📂 Arquivos
 Utilize o menu ao lado para navegar pelos documentos:
 
 ---
