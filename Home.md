@@ -4,7 +4,7 @@ Bem-vindo à documentação oficial do projeto **Smart Waiter**! Este sistema fo
 
 ---
 
-### 📂 Arquivos e Links Úteis
+### 📂 Arquivos
 Utilize o menu ao lado para navegar pelos documentos:
 
 ---
