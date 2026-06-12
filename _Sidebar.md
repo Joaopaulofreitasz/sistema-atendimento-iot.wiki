@@ -1,9 +1,7 @@
 ### 📌 Documentação
 
 * 🏠 [[Home]]
-* 📄 [[Roteiro de Extensão]]
-* ✉️ [[Carta de Apresentação]]
-* 📊 [[Slide da Apresentação]]
+* 📄 [[Documentação do Projeto]]
 
 ---
 
