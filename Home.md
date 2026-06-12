@@ -5,9 +5,7 @@ Bem-vindo à documentação oficial do projeto **Smart Waiter**! Este sistema fo
 ---
 
 ### 📂 Arquivos e Links Úteis
-Utilize o menu ao lado para navegar pelos documentos ou acesse diretamente pelos links abaixo:
-
-* 📑 **[Clique aqui para ver a Documentação(Documentação do Projeto)**
+Utilize o menu ao lado para navegar pelos documentos:
 
 ---
 _Smart Waiter • 2026_
